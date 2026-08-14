@@ -1,4 +1,4 @@
-# suoha · 一键梭哈
+# suoha · 一键安装代理节点
 
 Xray + Cloudflare Argo Tunnel 一键脚本。
 
