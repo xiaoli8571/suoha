@@ -1,6 +1,6 @@
-# suoha · 一键梭哈（去广告版）
+# suoha · 一键梭哈
 
-Xray + Cloudflare Argo Tunnel 一键脚本（原版去除帕斯云广告后的干净版本）。
+Xray + Cloudflare Argo Tunnel 一键脚本。
 
 ## 一键运行
 
