@@ -18,9 +18,6 @@ curl -sL https://raw.githubusercontent.com/xiaoli8571/suoha/main/suoha.sh -o suo
 
 Debian / Ubuntu / CentOS / Fedora / Alpine（自动识别包管理器）
 
-## 与原版的区别
-
-仅删除了帕斯云（pasyun.com）品牌推广内容（ASCII logo、站点广告、口号），所有功能代码未改动。
 
 ## 说明
 
